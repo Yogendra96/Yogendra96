@@ -196,7 +196,7 @@ Daily Breakdown:
   <summary><h2>⚡ Recent GitHub Activity</h2></summary>
 
   <!--START_SECTION:activity-->
-1. 🚀 Published release [decklab v0.0.2](https://github.com/Yogendra96/decklab/releases/tag/v0.0.2) in [Yogendra96/decklab](https://github.com/Yogendra96/decklab)
+1. 🎉 Merged PR [#1](https://github.com/Yogendra96/Kindred/pull/1) in [Yogendra96/Kindred](https://github.com/Yogendra96/Kindred)
   <!--END_SECTION:activity-->
 
 </details>
